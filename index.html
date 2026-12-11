@@ -1,12 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAYLIFE</title>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAYLIFE Events & Trivia</title>
+  <style>
+    body{margin:0;background:#0b0f19;color:#f1f5f9;font-family:system-ui,sans-serif;padding:20px;display:flex;flex-direction:column;align-items:center}
+    main{width:100%;max-width:700px} .card{background:#131a2a;border:1px solid #1e293b;border-radius:12px;padding:18px;margin-bottom:14px}
+    h1,h2{margin-top:0;color:#38bdf8} button,input,select{background:#1e293b;color:#f1f5f9;border:1px solid #334155;padding:9px 12px;border-radius:8px}
+    button{cursor:pointer;font-weight:600} .opt{display:block;width:100%;text-align:left;margin:6px 0}
+    .row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px} table{width:100%;border-collapse:collapse}
+    th,td{text-align:left;padding:8px;border-bottom:1px solid #1e293b} footer{margin-top:24px;color:#94a3b8;font-size:13px}
+    a{color:#38bdf8;text-decoration:none}
+  </style>
 </head>
 <body>
-  <main id="app"><h1>RAYLIFE</h1></main>
+  <main>
+    <div class="card">
+      <h1>RAYLIFE Live Trivia & Events</h1>
+      <p>Telegram Bot: <a href="https://t.me/raylifeEVENTSbot" target="_blank">@raylifeEVENTSbot</a></p>
+      <div class="row">
+        <button onclick="tab('play')">Play</button>
+        <button onclick="tab('board')">Leaderboard</button>
+        <button onclick="tab('admin')">Admin Builder</button>
+      </div>
+    </div>
+    <div id="t-play" class="card"><h2 id="qt">Loading...</h2><div id="qo"></div><p id="qf"></p><button onclick="idx++;render()">Next</button></div>
+    <div id="t-board" class="card" style="display:none"><h2>Leaderboard</h2><table><thead><tr><th>#</th><th>Player</th><th>Pts</th></tr></thead><tbody id="sb"></tbody></table></div>
+    <div id="t-admin" class="card" style="display:none">
+      <h2>Add Question</h2>
+      <div class="row"><input id="aq" placeholder="Question" style="flex:1"></div>
+      <div class="row"><input id="a0" placeholder="A"><input id="a1" placeholder="B"><input id="a2" placeholder="C"><input id="a3" placeholder="D"></div>
+      <div class="row"><select id="aa"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select><button onclick="bld()">Build</button></div>
+      <pre id="out" style="white-space:pre-wrap;background:#0b0f19;padding:10px;border-radius:8px"></pre>
+    </div>
+  </main>
   <footer>Clifford Ray Hackett | crh2509@icloud.com | 671-IKNOWME</footer>
+  <script>
+    let qs=[],idx=0,sc=0;
+    const tab=n=>['play','board','admin'].forEach(x=>document.getElementById('t-'+x).style.display=x===n?'block':'none');
+    async function init(){
+      qs=await(await fetch('questions.json?t='+Date.now())).json(); render();
+      const s=Object.values(await(await fetch('scores.json?t='+Date.now())).json()).sort((a,b)=>b.points-a.points);
+      document.getElementById('sb').innerHTML=s.length?s.map((r,i)=>`<tr><td>${i+1}</td><td>${r.name}</td><td>${r.points}</td></tr>`).join(''):'<tr><td colspan="3">No scores yet.</td></tr>';
+    }
+    function render(){
+      if(!qs.length)return; const q=qs[idx%qs.length];
+      document.getElementById('qt').textContent=`Q${idx%qs.length+1}: ${q.question}`;
+      document.getElementById('qf').textContent=`Score: ${sc} pts`;
+      document.getElementById('qo').innerHTML=q.options.map((o,i)=>`<button class="opt" onclick="ans(${i})">${String.fromCharCode(65+i)}. ${o}</button>`).join('');
+    }
+    function ans(c){const q=qs[idx%qs.length];if(c===q.answer){sc+=q.points||100;document.getElementById('qf').textContent=`Correct! Score: ${sc} pts`;}else{document.getElementById('qf').textContent=`Wrong: ${q.options[q.answer]}`;}}
+    function bld(){
+      const q=document.getElementById('aq').value.trim(),o=[0,1,2,3].map(i=>document.getElementById('a'+i).value.trim()),a=+document.getElementById('aa').value;
+      document.getElementById('out').textContent=`/add ${q} | ${o.join(' | ')} | ${['A','B','C','D'][a]}\n\n`+JSON.stringify([...qs,{id:qs.length+1,question:q,options:o,answer:a,points:100}],null,2);
+    }
+    init();
+  </script>
 </body>
 </html>
