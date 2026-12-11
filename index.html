@@ -27,10 +27,10 @@
     <div id="t-play" class="card"><h2 id="qt">Loading...</h2><div id="qo"></div><p id="qf"></p><button onclick="idx++;render()">Next</button></div>
     <div id="t-board" class="card" style="display:none"><h2>Leaderboard</h2><table><thead><tr><th>#</th><th>Player</th><th>Pts</th></tr></thead><tbody id="sb"></tbody></table></div>
     <div id="t-admin" class="card" style="display:none">
-      <h2>Add Question</h2>
+      <h2>Add Question (A, B, or C)</h2>
       <div class="row"><input id="aq" placeholder="Question" style="flex:1"></div>
-      <div class="row"><input id="a0" placeholder="A"><input id="a1" placeholder="B"><input id="a2" placeholder="C"><input id="a3" placeholder="D"></div>
-      <div class="row"><select id="aa"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select><button onclick="bld()">Build</button></div>
+      <div class="row"><input id="a0" placeholder="Option A"><input id="a1" placeholder="Option B"><input id="a2" placeholder="Option C"></div>
+      <div class="row"><select id="aa"><option value="0">Correct: A</option><option value="1">Correct: B</option><option value="2">Correct: C</option></select><button onclick="bld()">Build</button></div>
       <pre id="out" style="white-space:pre-wrap;background:#0b0f19;padding:10px;border-radius:8px"></pre>
     </div>
   </main>
@@ -47,12 +47,12 @@
       if(!qs.length)return; const q=qs[idx%qs.length];
       document.getElementById('qt').textContent=`Q${idx%qs.length+1}: ${q.question}`;
       document.getElementById('qf').textContent=`Score: ${sc} pts`;
-      document.getElementById('qo').innerHTML=q.options.map((o,i)=>`<button class="opt" onclick="ans(${i})">${String.fromCharCode(65+i)}. ${o}</button>`).join('');
+      document.getElementById('qo').innerHTML=q.options.slice(0,3).map((o,i)=>`<button class="opt" onclick="ans(${i})">${String.fromCharCode(65+i)}. ${o}</button>`).join('');
     }
     function ans(c){const q=qs[idx%qs.length];if(c===q.answer){sc+=q.points||100;document.getElementById('qf').textContent=`Correct! Score: ${sc} pts`;}else{document.getElementById('qf').textContent=`Wrong: ${q.options[q.answer]}`;}}
     function bld(){
-      const q=document.getElementById('aq').value.trim(),o=[0,1,2,3].map(i=>document.getElementById('a'+i).value.trim()),a=+document.getElementById('aa').value;
-      document.getElementById('out').textContent=`/add ${q} | ${o.join(' | ')} | ${['A','B','C','D'][a]}\n\n`+JSON.stringify([...qs,{id:qs.length+1,question:q,options:o,answer:a,points:100}],null,2);
+      const q=document.getElementById('aq').value.trim(),o=[0,1,2].map(i=>document.getElementById('a'+i).value.trim()),a=+document.getElementById('aa').value;
+      document.getElementById('out').textContent=`/add ${q} | ${o.join(' | ')} | ${['A','B','C'][a]}\n\n`+JSON.stringify([...qs,{id:qs.length+1,question:q,options:o,answer:a,points:100}],null,2);
     }
     init();
   </script>

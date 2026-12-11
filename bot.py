@@ -19,8 +19,8 @@ def tg(m, params=None):
     with urllib.request.urlopen(req, timeout=20) as r: return json.loads(r.read().decode())
 
 def fmt_q(q, i, tot):
-    opts = "\n".join(f"{chr(65+k)}. {o}" for k, o in enumerate(q["options"]))
-    return f"RAYLIFE Trivia ({i+1}/{tot}) - {q.get('points',100)} pts\n\n{q['question']}\n\n{opts}\n\nReply A, B, C, or D (/score, /next)."
+    opts = "\n".join(f"{chr(65+k)}. {o}" for k, o in enumerate(q["options"][:3]))
+    return f"RAYLIFE Trivia ({i+1}/{tot}) - {q.get('points',100)} pts\n\n{q['question']}\n\n{opts}\n\nReply A, B, or C (/score, /next)."
 
 def main():
     if not TOKEN: return
@@ -38,27 +38,27 @@ def main():
         sc.setdefault(uid, {"name": name, "points": 0})["name"] = name
         if txt.startswith("/add ") and uid == ADMIN_ID:
             p = [x.strip() for x in txt[5:].split("|")]
-            if len(p) == 6 and p[5].upper() in ["A","B","C","D"]:
-                qs.append({"id": len(qs)+1, "question": p[0], "options": p[1:5], "answer": ["A","B","C","D"].index(p[5].upper()), "points": 100})
+            if len(p) == 5 and p[4].upper() in ["A","B","C"]:
+                qs.append({"id": len(qs)+1, "question": p[0], "options": p[1:4], "answer": ["A","B","C"].index(p[4].upper()), "points": 100})
                 tg("sendMessage", {"chat_id": cid, "text": f"Added Q#{len(qs)}: {p[0]}"})
             else:
-                tg("sendMessage", {"chat_id": cid, "text": "Format: /add Question? | A | B | C | D | A"})
+                tg("sendMessage", {"chat_id": cid, "text": "Format: /add Question? | OptA | OptB | OptC | A"})
         elif txt in ["/start", "/play", "/next"] and qs:
             i = us["q_idx"] % len(qs)
             tg("sendMessage", {"chat_id": cid, "text": fmt_q(qs[i], i, len(qs))})
         elif txt == "/score":
             top = sorted(sc.values(), key=lambda x: x["points"], reverse=True)[:10]
             tg("sendMessage", {"chat_id": cid, "text": "Leaderboard:\n" + ("\n".join(f"{k+1}. {r['name']}: {r['points']} pts" for k,r in enumerate(top)) or "No scores yet.")})
-        elif txt.upper() in ["A","B","C","D"] and qs:
+        elif txt.upper() in ["A","B","C"] and qs:
             i = us["q_idx"] % len(qs)
             q = qs[i]
-            if ["A","B","C","D"].index(txt.upper()) == q["answer"]:
+            if ["A","B","C"].index(txt.upper()) == q["answer"]:
                 if q["id"] not in us["answered"]:
                     sc[uid]["points"] += q.get("points", 100)
                     us["answered"].append(q["id"])
                 rep = f"Correct! Total: {sc[uid]['points']} pts"
             else:
-                rep = f"Wrong. Answer: {['A','B','C','D'][q['answer']]}. {q['options'][q['answer']]}"
+                rep = f"Wrong. Answer: {['A','B','C'][q['answer']]}. {q['options'][q['answer']]}"
             us["q_idx"] = (i + 1) % len(qs)
             tg("sendMessage", {"chat_id": cid, "text": rep + "\n\n" + fmt_q(qs[us["q_idx"]], us["q_idx"], len(qs))})
     save_json("questions.json", qs); save_json("state.json", st); save_json("scores.json", sc)
