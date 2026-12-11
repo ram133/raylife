@@ -1,4 +1,26 @@
 [
-  {"id": 1, "question": "Which island is the largest and southernmost in the Mariana archipelago?", "options": ["Saipan", "Guam", "Tinian", "Rota"], "answer": 1, "points": 100},
-  {"id": 2, "question": "What is the speed of light in a vacuum (approx. km/s)?", "options": ["150,000", "299,792", "343,000", "1,080,000"], "answer": 1, "points": 100}
+  {
+    "id": 1,
+    "question": "Which island is the largest and southernmost in the Mariana archipelago?",
+    "options": [
+      "Saipan",
+      "Guam",
+      "Tinian",
+      "Rota"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 2,
+    "question": "What is the speed of light in a vacuum (approx. km/s)?",
+    "options": [
+      "150,000",
+      "299,792",
+      "343,000",
+      "1,080,000"
+    ],
+    "answer": 1,
+    "points": 100
+  }
 ]
