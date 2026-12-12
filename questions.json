@@ -51,10 +51,10 @@
     "id": 5,
     "question": "Who was appointed mediator on 12/13/2010, and what was the outcome of his 01/21/2011 Final Mediation Report?",
     "options": [
-      "Richard Rollins — Issues unresolved",
-      "D. Zane Swank — Full settlement reached",
-      "Curtis R. Gurley — Case dismissed",
-      "John Dean, Jr. — Venue changed to Colorado"
+      "Richard Rollins \u2014 Issues unresolved",
+      "D. Zane Swank \u2014 Full settlement reached",
+      "Curtis R. Gurley \u2014 Case dismissed",
+      "John Dean, Jr. \u2014 Venue changed to Colorado"
     ],
     "answer": 0,
     "points": 100
@@ -232,7 +232,7 @@
     "question": "What filings were recorded in January 2025 (01/07/2025 and 01/21/2025)?",
     "options": [
       "Motion for Writ of Mandamus and Notice of Appeal",
-      "Non-Opening Application (01/07/2025) and Non-Opening Application — Motion to Reopen (01/21/2025)",
+      "Non-Opening Application (01/07/2025) and Non-Opening Application \u2014 Motion to Reopen (01/21/2025)",
       "66th Weekly Motion for Discovery and Order of Continuance",
       "Change of Address Notice and Motion to Recuse Judge"
     ],
