@@ -1,24 +1,240 @@
 [
   {
     "id": 1,
-    "question": "Which island is the largest and southernmost in the Mariana archipelago?",
+    "question": "In 2009, what happened after Jacqueline begged Ray to go to the Philippines to handle the case?",
     "options": [
-      "Saipan",
-      "Guam",
-      "Tinian",
-      "Rota"
+      "She filed a joint stipulation in Cortez, Colorado",
+      "She told relatives he abandoned her and the kids and sold his things, including the computers bitcoin had been coded on",
+      "She appointed Richard Rollins as mediator",
+      "She transferred jurisdiction to Guam"
     ],
     "answer": 1,
     "points": 100
   },
   {
     "id": 2,
-    "question": "What is the speed of light in a vacuum (approx. km/s)?",
+    "question": "On 09/15/2010, who filed the Petition for Dissolution of Marriage in Case D-1116-DM-201000791?",
     "options": [
-      "150,000",
-      "299,792",
-      "343,000",
-      "1,080,000"
+      "Curtis R. Gurley",
+      "Richard Rollins",
+      "D. Zane Swank (Counsel for Petitioner)",
+      "DNA Legal Services"
+    ],
+    "answer": 2,
+    "points": 100
+  },
+  {
+    "id": 3,
+    "question": "Who was the initial judge assigned to Case D-1116-DM-201000791 on 09/15/2010?",
+    "options": [
+      "Judge Curtis R. Gurley",
+      "Judge John Dean, Jr.",
+      "Judge Richard Rollins",
+      "Judge D. Zane Swank"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 4,
+    "question": "On 11/15/2010, how did Respondent Clifford Hackett file his 4-page Answer?",
+    "options": [
+      "Through DNA Legal Services",
+      "Through D. Zane Swank",
+      "Pro Se",
+      "By faxed Joint Stipulation"
+    ],
+    "answer": 2,
+    "points": 100
+  },
+  {
+    "id": 5,
+    "question": "Who was appointed mediator on 12/13/2010, and what was the outcome of his 01/21/2011 Final Mediation Report?",
+    "options": [
+      "Richard Rollins — Issues unresolved",
+      "D. Zane Swank — Full settlement reached",
+      "Curtis R. Gurley — Case dismissed",
+      "John Dean, Jr. — Venue changed to Colorado"
+    ],
+    "answer": 0,
+    "points": 100
+  },
+  {
+    "id": 6,
+    "question": "What happened on 03/30/2011 in Farmington/Aztec District Court?",
+    "options": [
+      "Default Final Order on Child Custody and Support entered",
+      "Stipulated Partial Decree of Dissolution of Marriage entered (13 pages)",
+      "Order Allowing Withdrawal of D. Zane Swank",
+      "Order to Close case entered"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 7,
+    "question": "What order was entered on 08/05/2011, four days after Clifford Hackett submitted a Pro Se Motion to Set Aside?",
+    "options": [
+      "Order for Free Process",
+      "Default Final Order on Child Custody and Support (3 pages)",
+      "Order of Continuance",
+      "Emergency Order after hearing"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 8,
+    "question": "When did the court enter the Order Allowing Withdrawal of D. Zane Swank as Counsel for Petitioner?",
+    "options": [
+      "08/31/2011",
+      "10/19/2011",
+      "01/18/2012",
+      "09/13/2012"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 9,
+    "question": "Why did the court decline jurisdiction/action on the Joint Stipulation on 01/18/2012?",
+    "options": [
+      "The filing fee was not paid",
+      "The documents were unsigned/faxed and lacked contact details",
+      "The case had already been moved to Cortez, Colorado",
+      "Judge Curtis R. Gurley recused himself"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 10,
+    "question": "What happened on 04/30/2012?",
+    "options": [
+      "Emergency Order of June 21, 2012 was withdrawn",
+      "Filing Fee Waived (Order for Free Process) and Motion to Modify Custody filed by Clifford Hackett",
+      "DNA Legal Services entered an appearance",
+      "Notice of Appeal to Court of Appeals was filed"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 11,
+    "question": "To which location did Clifford Hackett file a Pro Se Motion to Change Venue on 06/25/2012?",
+    "options": [
+      "Tamuning, Guam",
+      "Cortez, Colorado",
+      "Phoenix, Arizona",
+      "Manila, Philippines"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 12,
+    "question": "What was ruled in the 07/27/2012 Order After Hearing?",
+    "options": [
+      "The June 21, 2012 Emergency Order was withdrawn and Petitioner was granted custody of Hazel, Faye, and Norman Hackett",
+      "The 08/05/2011 Default Judgment was vacated",
+      "Venue was transferred to Cortez, Colorado",
+      "The case was closed by dispositive motion"
+    ],
+    "answer": 0,
+    "points": 100
+  },
+  {
+    "id": 13,
+    "question": "Which organization entered an appearance for Petitioner at the 09/13/2012 hearing?",
+    "options": [
+      "Pacific Health Services",
+      "DNA Legal Services",
+      "New Mexico Legal Aid",
+      "D. Zane Swank Law Office"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 14,
+    "question": "What did Clifford Hackett file on 04/16/2014?",
+    "options": [
+      "Letter of Intent to Sue",
+      "Notice of Appeal to Court of Appeals / Supreme Court (appealing the 08/05/2011 Default Judgment)",
+      "Motion for Writ of Mandamus",
+      "Change of Address Notice"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 15,
+    "question": "What did the 10/10/2014 Disposition Order state regarding child support?",
+    "options": [
+      "Child support was increased retroactively to 2009",
+      "The court no longer had continuing exclusive jurisdiction over child support (and denied the Motion to Change Venue)",
+      "Child support was transferred to Guam",
+      "Mediation was ordered with Richard Rollins"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 16,
+    "question": "What did Clifford Hackett file on 11/26/2014?",
+    "options": [
+      "Stipulated Partial Decree",
+      "Letter of Intent to Sue",
+      "Motion for Writ of Mandamus",
+      "Application for Free Process"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 17,
+    "question": "How many weekly motions for discovery, correction, and hearing had Respondent reached by 03/23/2016?",
+    "options": [
+      "37th Weekly",
+      "50th Weekly",
+      "54th Weekly",
+      "66th Weekly"
+    ],
+    "answer": 3,
+    "points": 100
+  },
+  {
+    "id": 18,
+    "question": "What happened on 10/11/2016 in Case D-1116-DM-201000791?",
+    "options": [
+      "Judge Curtis R. Gurley was assigned",
+      "Order to Close case entered (Case dismissed/decided by dispositive motion)",
+      "Motion for Continuance was granted",
+      "Notice of Appeal was granted"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 19,
+    "question": "What two events occurred on 05/18/2023?",
+    "options": [
+      "Motion to Reopen filed and Order to Close entered",
+      "Motion for Writ of Mandamus filed by Clifford Hackett and Administrative Notice assigning Judge Curtis R. Gurley",
+      "Non-Opening Application filed and Free Process granted",
+      "Notice of Hearing set and telephonic appearance denied"
+    ],
+    "answer": 1,
+    "points": 100
+  },
+  {
+    "id": 20,
+    "question": "What filings were recorded in January 2025 (01/07/2025 and 01/21/2025)?",
+    "options": [
+      "Motion for Writ of Mandamus and Notice of Appeal",
+      "Non-Opening Application (01/07/2025) and Non-Opening Application — Motion to Reopen (01/21/2025)",
+      "66th Weekly Motion for Discovery and Order of Continuance",
+      "Change of Address Notice and Motion to Recuse Judge"
     ],
     "answer": 1,
     "points": 100
