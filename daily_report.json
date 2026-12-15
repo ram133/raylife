@@ -1,12 +1,12 @@
 {
   "updated_date": "2026-12-15",
-  "total_products": 2,
+  "total_products": 3,
   "latest_product": {
-    "slug": "guam-resource-chst-time-zone-workflow-helper-2026-12-15",
-    "title": "Guam Resource: Chst Time-Zone & Workflow Helper (2026-12-15)",
-    "category": "Guam Resource",
-    "focus": "ChST time-zone & workflow helper",
-    "summary": "Ready-to-use digital guam resource focused on ChST time-zone & workflow helper for fast solo execution.",
+    "slug": "ai-workflow-structured-output-checklist-2026-12-15",
+    "title": "AI Workflow: Structured Output Checklist (2026-12-15)",
+    "category": "AI Workflow",
+    "focus": "structured output checklist",
+    "summary": "Ready-to-use digital ai workflow focused on structured output checklist for fast solo execution.",
     "created_date": "2026-12-15",
     "payment_methods": [
       "PayPal",
