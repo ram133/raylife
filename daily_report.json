@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-15",
-  "total_products": 3,
+  "updated_date": "2026-12-16",
+  "total_products": 4,
   "latest_product": {
-    "slug": "ai-workflow-structured-output-checklist-2026-12-15",
-    "title": "AI Workflow: Structured Output Checklist (2026-12-15)",
-    "category": "AI Workflow",
-    "focus": "structured output checklist",
-    "summary": "Ready-to-use digital ai workflow focused on structured output checklist for fast solo execution.",
-    "created_date": "2026-12-15",
+    "slug": "prompt-pack-copy-paste-research-prompts-2026-12-16",
+    "title": "Prompt Pack: Copy-Paste Research Prompts (2026-12-16)",
+    "category": "Prompt Pack",
+    "focus": "copy-paste research prompts",
+    "summary": "Ready-to-use digital prompt pack focused on copy-paste research prompts for fast solo execution.",
+    "created_date": "2026-12-16",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
