@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-16",
-  "total_products": 4,
+  "updated_date": "2026-12-17",
+  "total_products": 5,
   "latest_product": {
-    "slug": "prompt-pack-copy-paste-research-prompts-2026-12-16",
-    "title": "Prompt Pack: Copy-Paste Research Prompts (2026-12-16)",
-    "category": "Prompt Pack",
-    "focus": "copy-paste research prompts",
-    "summary": "Ready-to-use digital prompt pack focused on copy-paste research prompts for fast solo execution.",
-    "created_date": "2026-12-16",
+    "slug": "automation-kit-google-sheets-apps-script-helper-2026-12-17",
+    "title": "Automation Kit: Google Sheets & Apps Script Helper (2026-12-17)",
+    "category": "Automation Kit",
+    "focus": "Google Sheets & Apps Script helper",
+    "summary": "Ready-to-use digital automation kit focused on Google Sheets & Apps Script helper for fast solo execution.",
+    "created_date": "2026-12-17",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
