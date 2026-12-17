@@ -1,9 +1,11 @@
 {
-  "offset": 611771258,
+  "offset": 611771259,
   "users": {
     "7372546657": {
-      "q_idx": 0,
-      "answered": []
+      "q_idx": 1,
+      "answered": [
+        1
+      ]
     }
   }
 }
