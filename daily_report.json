@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-17",
-  "total_products": 5,
+  "updated_date": "2026-12-18",
+  "total_products": 6,
   "latest_product": {
-    "slug": "automation-kit-google-sheets-apps-script-helper-2026-12-17",
-    "title": "Automation Kit: Google Sheets & Apps Script Helper (2026-12-17)",
-    "category": "Automation Kit",
-    "focus": "Google Sheets & Apps Script helper",
-    "summary": "Ready-to-use digital automation kit focused on Google Sheets & Apps Script helper for fast solo execution.",
-    "created_date": "2026-12-17",
+    "slug": "digital-template-project-tracker-template-2026-12-18",
+    "title": "Digital Template: Project Tracker Template (2026-12-18)",
+    "category": "Digital Template",
+    "focus": "project tracker template",
+    "summary": "Ready-to-use digital digital template focused on project tracker template for fast solo execution.",
+    "created_date": "2026-12-18",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
