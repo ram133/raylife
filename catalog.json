@@ -88,5 +88,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "micro-saas-starter-static-landing-pricing-layout-2026-12-19",
+    "title": "Micro SaaS Starter: Static Landing & Pricing Layout (2026-12-19)",
+    "category": "Micro SaaS Starter",
+    "focus": "static landing & pricing layout",
+    "summary": "Ready-to-use digital micro saas starter focused on static landing & pricing layout for fast solo execution.",
+    "created_date": "2026-12-19",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]

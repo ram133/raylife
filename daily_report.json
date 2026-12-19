@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-18",
-  "total_products": 6,
+  "updated_date": "2026-12-19",
+  "total_products": 7,
   "latest_product": {
-    "slug": "digital-template-project-tracker-template-2026-12-18",
-    "title": "Digital Template: Project Tracker Template (2026-12-18)",
-    "category": "Digital Template",
-    "focus": "project tracker template",
-    "summary": "Ready-to-use digital digital template focused on project tracker template for fast solo execution.",
-    "created_date": "2026-12-18",
+    "slug": "micro-saas-starter-static-landing-pricing-layout-2026-12-19",
+    "title": "Micro SaaS Starter: Static Landing & Pricing Layout (2026-12-19)",
+    "category": "Micro SaaS Starter",
+    "focus": "static landing & pricing layout",
+    "summary": "Ready-to-use digital micro saas starter focused on static landing & pricing layout for fast solo execution.",
+    "created_date": "2026-12-19",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
