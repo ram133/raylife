@@ -1,12 +1,12 @@
 {
   "updated_date": "2026-12-19",
-  "total_products": 7,
+  "total_products": 8,
   "latest_product": {
-    "slug": "micro-saas-starter-static-landing-pricing-layout-2026-12-19",
-    "title": "Micro SaaS Starter: Static Landing & Pricing Layout (2026-12-19)",
-    "category": "Micro SaaS Starter",
-    "focus": "static landing & pricing layout",
-    "summary": "Ready-to-use digital micro saas starter focused on static landing & pricing layout for fast solo execution.",
+    "slug": "content-system-cross-post-caption-matrix-2026-12-19",
+    "title": "Content System: Cross-Post Caption Matrix (2026-12-19)",
+    "category": "Content System",
+    "focus": "cross-post caption matrix",
+    "summary": "Ready-to-use digital content system focused on cross-post caption matrix for fast solo execution.",
     "created_date": "2026-12-19",
     "payment_methods": [
       "PayPal",
