@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-19",
-  "total_products": 8,
+  "updated_date": "2026-12-21",
+  "total_products": 9,
   "latest_product": {
-    "slug": "content-system-cross-post-caption-matrix-2026-12-19",
-    "title": "Content System: Cross-Post Caption Matrix (2026-12-19)",
-    "category": "Content System",
-    "focus": "cross-post caption matrix",
-    "summary": "Ready-to-use digital content system focused on cross-post caption matrix for fast solo execution.",
-    "created_date": "2026-12-19",
+    "slug": "agent-toolkit-tool-use-verification-checklist-2026-12-21",
+    "title": "Agent Toolkit: Tool-Use Verification Checklist (2026-12-21)",
+    "category": "Agent Toolkit",
+    "focus": "tool-use verification checklist",
+    "summary": "Ready-to-use digital agent toolkit focused on tool-use verification checklist for fast solo execution.",
+    "created_date": "2026-12-21",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
