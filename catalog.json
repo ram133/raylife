@@ -133,5 +133,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "local-business-asset-digital-service-menu-faq-2026-12-22",
+    "title": "Local Business Asset: Digital Service Menu & Faq (2026-12-22)",
+    "category": "Local Business Asset",
+    "focus": "digital service menu & FAQ",
+    "summary": "Ready-to-use digital local business asset focused on digital service menu & FAQ for fast solo execution.",
+    "created_date": "2026-12-22",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]

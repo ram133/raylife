@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-21",
-  "total_products": 9,
+  "updated_date": "2026-12-22",
+  "total_products": 10,
   "latest_product": {
-    "slug": "agent-toolkit-tool-use-verification-checklist-2026-12-21",
-    "title": "Agent Toolkit: Tool-Use Verification Checklist (2026-12-21)",
-    "category": "Agent Toolkit",
-    "focus": "tool-use verification checklist",
-    "summary": "Ready-to-use digital agent toolkit focused on tool-use verification checklist for fast solo execution.",
-    "created_date": "2026-12-21",
+    "slug": "local-business-asset-digital-service-menu-faq-2026-12-22",
+    "title": "Local Business Asset: Digital Service Menu & Faq (2026-12-22)",
+    "category": "Local Business Asset",
+    "focus": "digital service menu & FAQ",
+    "summary": "Ready-to-use digital local business asset focused on digital service menu & FAQ for fast solo execution.",
+    "created_date": "2026-12-22",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
