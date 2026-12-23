@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-22",
-  "total_products": 10,
+  "updated_date": "2026-12-23",
+  "total_products": 11,
   "latest_product": {
-    "slug": "local-business-asset-digital-service-menu-faq-2026-12-22",
-    "title": "Local Business Asset: Digital Service Menu & Faq (2026-12-22)",
-    "category": "Local Business Asset",
-    "focus": "digital service menu & FAQ",
-    "summary": "Ready-to-use digital local business asset focused on digital service menu & FAQ for fast solo execution.",
-    "created_date": "2026-12-22",
+    "slug": "pwa-tool-single-file-browser-utility-2026-12-23",
+    "title": "PWA Tool: Single-File Browser Utility (2026-12-23)",
+    "category": "PWA Tool",
+    "focus": "single-file browser utility",
+    "summary": "Ready-to-use digital pwa tool focused on single-file browser utility for fast solo execution.",
+    "created_date": "2026-12-23",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
