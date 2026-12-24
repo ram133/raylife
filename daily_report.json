@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-23",
-  "total_products": 11,
+  "updated_date": "2026-12-24",
+  "total_products": 12,
   "latest_product": {
-    "slug": "pwa-tool-single-file-browser-utility-2026-12-23",
-    "title": "PWA Tool: Single-File Browser Utility (2026-12-23)",
-    "category": "PWA Tool",
-    "focus": "single-file browser utility",
-    "summary": "Ready-to-use digital pwa tool focused on single-file browser utility for fast solo execution.",
-    "created_date": "2026-12-23",
+    "slug": "guam-resource-local-digital-directory-kit-2026-12-24",
+    "title": "Guam Resource: Local Digital Directory Kit (2026-12-24)",
+    "category": "Guam Resource",
+    "focus": "local digital directory kit",
+    "summary": "Ready-to-use digital guam resource focused on local digital directory kit for fast solo execution.",
+    "created_date": "2026-12-24",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"

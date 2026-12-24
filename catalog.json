@@ -163,5 +163,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "guam-resource-local-digital-directory-kit-2026-12-24",
+    "title": "Guam Resource: Local Digital Directory Kit (2026-12-24)",
+    "category": "Guam Resource",
+    "focus": "local digital directory kit",
+    "summary": "Ready-to-use digital guam resource focused on local digital directory kit for fast solo execution.",
+    "created_date": "2026-12-24",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]
