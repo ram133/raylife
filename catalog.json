@@ -178,5 +178,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "ai-workflow-multi-step-prompt-chain-2026-12-25",
+    "title": "AI Workflow: Multi-Step Prompt Chain (2026-12-25)",
+    "category": "AI Workflow",
+    "focus": "multi-step prompt chain",
+    "summary": "Ready-to-use digital ai workflow focused on multi-step prompt chain for fast solo execution.",
+    "created_date": "2026-12-25",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]
