@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-25",
-  "total_products": 13,
+  "updated_date": "2026-12-26",
+  "total_products": 14,
   "latest_product": {
-    "slug": "ai-workflow-multi-step-prompt-chain-2026-12-25",
-    "title": "AI Workflow: Multi-Step Prompt Chain (2026-12-25)",
-    "category": "AI Workflow",
-    "focus": "multi-step prompt chain",
-    "summary": "Ready-to-use digital ai workflow focused on multi-step prompt chain for fast solo execution.",
-    "created_date": "2026-12-25",
+    "slug": "prompt-pack-content-batching-prompt-set-2026-12-26",
+    "title": "Prompt Pack: Content Batching Prompt Set (2026-12-26)",
+    "category": "Prompt Pack",
+    "focus": "content batching prompt set",
+    "summary": "Ready-to-use digital prompt pack focused on content batching prompt set for fast solo execution.",
+    "created_date": "2026-12-26",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
