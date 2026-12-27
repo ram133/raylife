@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-26",
-  "total_products": 14,
+  "updated_date": "2026-12-27",
+  "total_products": 15,
   "latest_product": {
-    "slug": "prompt-pack-content-batching-prompt-set-2026-12-26",
-    "title": "Prompt Pack: Content Batching Prompt Set (2026-12-26)",
-    "category": "Prompt Pack",
-    "focus": "content batching prompt set",
-    "summary": "Ready-to-use digital prompt pack focused on content batching prompt set for fast solo execution.",
-    "created_date": "2026-12-26",
+    "slug": "automation-kit-scheduled-digest-workflow-2026-12-27",
+    "title": "Automation Kit: Scheduled Digest Workflow (2026-12-27)",
+    "category": "Automation Kit",
+    "focus": "scheduled digest workflow",
+    "summary": "Ready-to-use digital automation kit focused on scheduled digest workflow for fast solo execution.",
+    "created_date": "2026-12-27",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
