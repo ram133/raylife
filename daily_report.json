@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-27",
-  "total_products": 15,
+  "updated_date": "2026-12-28",
+  "total_products": 16,
   "latest_product": {
-    "slug": "automation-kit-scheduled-digest-workflow-2026-12-27",
-    "title": "Automation Kit: Scheduled Digest Workflow (2026-12-27)",
-    "category": "Automation Kit",
-    "focus": "scheduled digest workflow",
-    "summary": "Ready-to-use digital automation kit focused on scheduled digest workflow for fast solo execution.",
-    "created_date": "2026-12-27",
+    "slug": "digital-template-clean-markdown-html-starter-2026-12-28",
+    "title": "Digital Template: Clean Markdown & Html Starter (2026-12-28)",
+    "category": "Digital Template",
+    "focus": "clean Markdown & HTML starter",
+    "summary": "Ready-to-use digital digital template focused on clean Markdown & HTML starter for fast solo execution.",
+    "created_date": "2026-12-28",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
