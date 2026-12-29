@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-28",
-  "total_products": 16,
+  "updated_date": "2026-12-29",
+  "total_products": 17,
   "latest_product": {
-    "slug": "digital-template-clean-markdown-html-starter-2026-12-28",
-    "title": "Digital Template: Clean Markdown & Html Starter (2026-12-28)",
-    "category": "Digital Template",
-    "focus": "clean Markdown & HTML starter",
-    "summary": "Ready-to-use digital digital template focused on clean Markdown & HTML starter for fast solo execution.",
-    "created_date": "2026-12-28",
+    "slug": "micro-saas-starter-json-backed-mini-catalog-2026-12-29",
+    "title": "Micro SaaS Starter: Json-Backed Mini Catalog (2026-12-29)",
+    "category": "Micro SaaS Starter",
+    "focus": "JSON-backed mini catalog",
+    "summary": "Ready-to-use digital micro saas starter focused on JSON-backed mini catalog for fast solo execution.",
+    "created_date": "2026-12-29",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"

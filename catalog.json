@@ -238,5 +238,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "micro-saas-starter-json-backed-mini-catalog-2026-12-29",
+    "title": "Micro SaaS Starter: Json-Backed Mini Catalog (2026-12-29)",
+    "category": "Micro SaaS Starter",
+    "focus": "JSON-backed mini catalog",
+    "summary": "Ready-to-use digital micro saas starter focused on JSON-backed mini catalog for fast solo execution.",
+    "created_date": "2026-12-29",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]
