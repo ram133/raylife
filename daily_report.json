@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-29",
-  "total_products": 17,
+  "updated_date": "2026-12-30",
+  "total_products": 18,
   "latest_product": {
-    "slug": "micro-saas-starter-json-backed-mini-catalog-2026-12-29",
-    "title": "Micro SaaS Starter: Json-Backed Mini Catalog (2026-12-29)",
-    "category": "Micro SaaS Starter",
-    "focus": "JSON-backed mini catalog",
-    "summary": "Ready-to-use digital micro saas starter focused on JSON-backed mini catalog for fast solo execution.",
-    "created_date": "2026-12-29",
+    "slug": "content-system-weekly-publishing-calendar-2026-12-30",
+    "title": "Content System: Weekly Publishing Calendar (2026-12-30)",
+    "category": "Content System",
+    "focus": "weekly publishing calendar",
+    "summary": "Ready-to-use digital content system focused on weekly publishing calendar for fast solo execution.",
+    "created_date": "2026-12-30",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"

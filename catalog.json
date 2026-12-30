@@ -253,5 +253,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "content-system-weekly-publishing-calendar-2026-12-30",
+    "title": "Content System: Weekly Publishing Calendar (2026-12-30)",
+    "category": "Content System",
+    "focus": "weekly publishing calendar",
+    "summary": "Ready-to-use digital content system focused on weekly publishing calendar for fast solo execution.",
+    "created_date": "2026-12-30",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]
