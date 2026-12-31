@@ -268,5 +268,20 @@
     "paypal": "crh2509@icloud.com",
     "phone": "+1-671-456-6963 (671-IKNOWME)",
     "signal": "Iknowme.08"
+  },
+  {
+    "slug": "agent-toolkit-role-guardrail-spec-2026-12-31",
+    "title": "Agent Toolkit: Role & Guardrail Spec (2026-12-31)",
+    "category": "Agent Toolkit",
+    "focus": "role & guardrail spec",
+    "summary": "Ready-to-use digital agent toolkit focused on role & guardrail spec for fast solo execution.",
+    "created_date": "2026-12-31",
+    "payment_methods": [
+      "PayPal",
+      "Signal MobileCoin"
+    ],
+    "paypal": "crh2509@icloud.com",
+    "phone": "+1-671-456-6963 (671-IKNOWME)",
+    "signal": "Iknowme.08"
   }
 ]
