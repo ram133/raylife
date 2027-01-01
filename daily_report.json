@@ -1,13 +1,13 @@
 {
-  "updated_date": "2026-12-31",
-  "total_products": 19,
+  "updated_date": "2027-01-01",
+  "total_products": 20,
   "latest_product": {
-    "slug": "agent-toolkit-role-guardrail-spec-2026-12-31",
-    "title": "Agent Toolkit: Role & Guardrail Spec (2026-12-31)",
-    "category": "Agent Toolkit",
-    "focus": "role & guardrail spec",
-    "summary": "Ready-to-use digital agent toolkit focused on role & guardrail spec for fast solo execution.",
-    "created_date": "2026-12-31",
+    "slug": "local-business-asset-follow-up-review-message-kit-2027-01-01",
+    "title": "Local Business Asset: Follow-Up & Review Message Kit (2027-01-01)",
+    "category": "Local Business Asset",
+    "focus": "follow-up & review message kit",
+    "summary": "Ready-to-use digital local business asset focused on follow-up & review message kit for fast solo execution.",
+    "created_date": "2027-01-01",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
