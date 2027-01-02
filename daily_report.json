@@ -1,13 +1,13 @@
 {
-  "updated_date": "2027-01-01",
-  "total_products": 20,
+  "updated_date": "2027-01-02",
+  "total_products": 21,
   "latest_product": {
-    "slug": "local-business-asset-follow-up-review-message-kit-2027-01-01",
-    "title": "Local Business Asset: Follow-Up & Review Message Kit (2027-01-01)",
-    "category": "Local Business Asset",
-    "focus": "follow-up & review message kit",
-    "summary": "Ready-to-use digital local business asset focused on follow-up & review message kit for fast solo execution.",
-    "created_date": "2027-01-01",
+    "slug": "pwa-tool-mobile-first-tracker-2027-01-02",
+    "title": "PWA Tool: Mobile-First Tracker (2027-01-02)",
+    "category": "PWA Tool",
+    "focus": "mobile-first tracker",
+    "summary": "Ready-to-use digital pwa tool focused on mobile-first tracker for fast solo execution.",
+    "created_date": "2027-01-02",
     "payment_methods": [
       "PayPal",
       "Signal MobileCoin"
